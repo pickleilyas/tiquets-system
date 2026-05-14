@@ -1,0 +1,15 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(docker --version)",
+      "Bash(docker compose *)",
+      "PowerShell(Get-Process \"Docker Desktop\" -ErrorAction SilentlyContinue)",
+      "PowerShell(Get-Service \"com.docker.service\" -ErrorAction SilentlyContinue)",
+      "PowerShell(Start-Service \"com.docker.service\" -ErrorAction SilentlyContinue)",
+      "PowerShell(Get-Service \"com.docker.service\")",
+      "PowerShell(docker info 2>&1)",
+      "Bash(docker exec *)",
+      "Bash(docker volume *)"
+    ]
+  }
+}
